@@ -1,5 +1,4 @@
 import Image from "next/image";
-import SiteNav from "./SiteNav";
 import SiteFooter from "./SiteFooter";
 import VenueGrid from "./VenueGrid";
 import FaqList from "./FaqList";
@@ -10,7 +9,7 @@ import GetAppLink from "./GetAppLink";
 import StoreButtons from "./StoreButtons";
 import { CONTACT_EMAIL, MEMBER_COUNT } from "./links";
 
-const W = "mx-auto max-w-[1200px] px-5 md:px-8";
+const W = "mx-auto max-w-[1440px] px-5 md:px-10 xl:px-14";
 
 function Check({ color = "#1E7A3E" }: { color?: string }) {
   return (
@@ -31,7 +30,6 @@ const FAQS = [
 export default function MembersHome() {
   return (
     <>
-      <SiteNav side="members" />
       <main id="main-content" className="overflow-x-clip text-[#0A0A12]">
         {/* Hero */}
         <section className={`${W} flex flex-wrap items-center gap-10 pb-16 pt-4 md:pb-24 md:pt-6`}>

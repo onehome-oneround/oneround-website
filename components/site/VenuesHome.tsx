@@ -1,13 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
-import SiteNav from "./SiteNav";
 import SiteFooter from "./SiteFooter";
 import VenueGrid from "./VenueGrid";
 import FaqList from "./FaqList";
 import VenueApplyForm from "./VenueApplyForm";
 import { CONTACT_EMAIL, MEMBER_COUNT } from "./links";
 
-const W = "mx-auto max-w-[1200px] px-5 md:px-8";
+const W = "mx-auto max-w-[1440px] px-5 md:px-10 xl:px-14";
 const BLUE = "#2387F0";
 
 /* Example month of redemptions, for illustration only (labelled on the page). */
@@ -60,7 +59,6 @@ const FAQS = [
 export default function VenuesHome() {
   return (
     <>
-      <SiteNav side="venues" />
       <main id="main-content" className="overflow-x-clip text-[#0A0A12]">
         {/* Hero */}
         <section className={`${W} flex flex-wrap items-center gap-10 pb-16 pt-4 md:pb-24 md:pt-6`}>

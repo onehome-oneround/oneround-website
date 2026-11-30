@@ -8,3 +8,4 @@ export const ABN = "53 691 600 263";
 export const INSTAGRAM_URL = "https://www.instagram.com/oneroundapp";
 export const TIKTOK_URL = "https://www.tiktok.com/@oneroundapp";
 export const CONTACT_EMAIL = "hello@oneround.au";
+export const VENUE_PORTAL_LOGIN_URL = "https://vendor.oneround.au/login";
