@@ -84,7 +84,7 @@ export function Badge({ className = "" }: { className?: string }) {
         fill="currentColor"
         stroke="none"
         style={{
-          fontFamily: "var(--font-mono), ui-monospace, monospace",
+          fontFamily: "var(--font-outfit), system-ui, sans-serif",
           fontSize: "10px",
           fontWeight: 700,
           letterSpacing: "0.22em",

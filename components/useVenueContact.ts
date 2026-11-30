@@ -45,7 +45,7 @@ export function useVenueContact() {
       } else {
         // Off the home page, route home to the deep link; the venue Contact
         // section re-scrolls itself once it renders there (see Contact.tsx).
-        router.push("/?view=venue#contact");
+        router.push("/venues#apply");
       }
     },
     [setAudience, router, pathname],

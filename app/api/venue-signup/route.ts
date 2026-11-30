@@ -1,18 +1,14 @@
 import { NextResponse } from "next/server";
+import { CONTACT_EMAIL } from "@/components/site/links";
 
 /*
-  Retained for future portal integration — not currently used. The venue signup
-  form (components/VenueSignupForm.tsx) now hands off via mailto and no longer
-  posts here; this handler is kept intact so a server-side intake can be wired
-  back up later without rebuilding it.
+  Venue enquiry intake for the /venues "Partner with OneRound" form
+  (components/site/VenueApplyForm.tsx).
 
-  Venue signup intake.
-
-  TODO (LAUNCH BLOCKER): this only logs to the server console. Before venues are
-  actually pointed at the form, wire real delivery to hello@oneround.au via
-  Resend, Postmark or similar — a submission that only reaches stdout is a lost
-  lead, and on most hosts those logs roll off within days. See the launch
-  runbook note in AGENTS.md.
+  Delivery: emailed to CONTACT_EMAIL through Resend's HTTP API when
+  RESEND_API_KEY and RESEND_FROM (a sender on a domain verified in Resend) are
+  set. Without them the submission is logged and the form is told it failed, so
+  the visitor sees the email fallback instead of a false "sent".
 
   CSRF. Next's built-in CSRF protection is a Server Actions feature: POST-only
   plus an Origin/Host comparison, applied automatically. Route Handlers get none
@@ -112,13 +108,11 @@ export async function POST(request: Request) {
   if (!email) errors.email = "Email is required.";
   else if (!EMAIL.test(email)) errors.email = "Enter a valid email address.";
   if (!phone) errors.phone = "Phone is required.";
-  if (!venueType) errors.venueType = "Select a venue type.";
-  else if (!VENUE_TYPES.includes(venueType))
+  if (venueType && !VENUE_TYPES.includes(venueType))
     errors.venueType = "Select a venue type.";
 
   const capacity = Number(capacityRaw);
-  if (!capacityRaw) errors.capacity = "Approximate capacity is required.";
-  else if (!Number.isInteger(capacity) || capacity < 1)
+  if (capacityRaw && (!Number.isInteger(capacity) || capacity < 1))
     errors.capacity = "Enter a whole number greater than zero.";
 
   if (about.length > 500) errors.about = "Keep this under 500 characters.";
@@ -128,7 +122,7 @@ export async function POST(request: Request) {
   }
 
   /*
-    Until delivery is wired, this log IS the lead. Keep it greppable and keep
+    Logged as a backup record of every lead, before the email is sent. Keep it greppable and keep
     every field on its own line — a single-line blob is unreadable in a hosting
     dashboard. User agent and timestamp are here for triage (spotting a burst of
     near-identical submissions), not analytics.
@@ -142,14 +136,49 @@ export async function POST(request: Request) {
       `Contact name:  ${contactName}`,
       `Email:         ${email}`,
       `Phone:         ${phone}`,
-      `Venue type:    ${venueType}`,
-      `Capacity:      ${capacity}`,
+      `Venue type:    ${venueType || "(not given)"}`,
+      `Capacity:      ${capacityRaw || "(not given)"}`,
       `About:         ${about || "(not given)"}`,
       `User agent:    ${request.headers.get("user-agent") ?? "(none)"}`,
       "====================================================",
       "",
     ].join("\n"),
   );
+
+  const key = process.env.RESEND_API_KEY;
+  const from = process.env.RESEND_FROM;
+  if (!key || !from) {
+    console.error("[venue-signup] RESEND_API_KEY / RESEND_FROM not set; the enquiry above was not emailed");
+    return NextResponse.json({ error: "Delivery not configured." }, { status: 503 });
+  }
+
+  const text = [
+    `Venue: ${venueName}`,
+    `Contact: ${contactName}`,
+    `Email: ${email}`,
+    `Phone: ${phone}`,
+    ...(venueType ? [`Venue type: ${venueType}`] : []),
+    ...(capacityRaw ? [`Capacity: ${capacityRaw}`] : []),
+    "",
+    about || "(no message)",
+  ].join("\n");
+
+  const sent = await fetch("https://api.resend.com/emails", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+    body: JSON.stringify({
+      from,
+      to: [CONTACT_EMAIL],
+      reply_to: email,
+      subject: `New venue enquiry: ${venueName}`,
+      text,
+    }),
+  }).catch(() => null);
+
+  if (!sent || !sent.ok) {
+    console.error("[venue-signup] email delivery failed", sent?.status);
+    return NextResponse.json({ error: "Could not send." }, { status: 502 });
+  }
 
   return NextResponse.json({ ok: true });
 }
