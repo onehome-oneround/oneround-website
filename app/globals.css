@@ -73,9 +73,9 @@
   --color-accent: var(--accent);
   --color-accent-deep: var(--accent-deep);
 
-  --font-display: var(--font-display); /* Fraunces */
-  --font-sans: var(--font-sans); /* Hanken Grotesk */
-  --font-mono: var(--font-mono); /* Space Mono */
+  --font-display: var(--font-outfit); /* Outfit (matches the app) */
+  --font-sans: var(--font-outfit);
+  --font-mono: var(--font-outfit);
 }
 
 @layer base {
@@ -87,7 +87,7 @@
   body {
     background-color: var(--white);
     color: var(--ink);
-    font-family: var(--font-sans), system-ui, sans-serif;
+    font-family: var(--font-outfit), system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
     overflow-x: hidden;
@@ -97,7 +97,7 @@
   h1,
   h2,
   h3 {
-    font-family: var(--font-display), Georgia, serif;
+    font-family: var(--font-outfit), system-ui, sans-serif;
     font-optical-sizing: auto;
     letter-spacing: -0.018em;
     line-height: 1;
@@ -157,10 +157,10 @@
 }
 
 .font-display {
-  font-family: var(--font-display), Georgia, serif;
+  font-family: var(--font-outfit), system-ui, sans-serif;
 }
 .font-mono {
-  font-family: var(--font-mono), ui-monospace, monospace;
+  font-family: var(--font-outfit), ui-monospace, monospace;
 }
 
 /* Accent helpers — smoothly retint when the audience toggles. */
@@ -179,7 +179,7 @@
 
 /* Monospace listings label — the recurring metadata voice. */
 .kicker {
-  font-family: var(--font-mono), ui-monospace, monospace;
+  font-family: var(--font-outfit), ui-monospace, monospace;
   font-size: 0.6875rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -188,7 +188,7 @@
 
 /* Oversized editorial index numeral (01 — 08). Light weight, set huge. */
 .index-num {
-  font-family: var(--font-display), Georgia, serif;
+  font-family: var(--font-outfit), system-ui, sans-serif;
   font-weight: 300;
   font-style: italic;
   line-height: 0.8;
@@ -202,7 +202,7 @@
      --d           → draw delay
    ---------------------------------------------------------------------- */
 .accent-ital {
-  font-family: var(--font-display), Georgia, serif;
+  font-family: var(--font-outfit), system-ui, sans-serif;
   font-style: italic;
   font-weight: 400;
   position: relative;
@@ -425,7 +425,7 @@
   margin-top: 1.15rem;
 }
 .legal-prose h2 {
-  font-family: var(--font-display), Georgia, serif;
+  font-family: var(--font-outfit), system-ui, sans-serif;
   color: var(--ink);
   font-size: 1.6rem;
   line-height: 1.12;
@@ -433,7 +433,7 @@
   margin-top: 3rem;
 }
 .legal-prose h3 {
-  font-family: var(--font-display), Georgia, serif;
+  font-family: var(--font-outfit), system-ui, sans-serif;
   color: var(--ink);
   font-size: 1.2rem;
   line-height: 1.2;
@@ -511,7 +511,7 @@
   line-height: 1.5;
 }
 .legal-prose thead th {
-  font-family: var(--font-mono), ui-monospace, monospace;
+  font-family: var(--font-outfit), ui-monospace, monospace;
   font-size: 0.6875rem;
   font-weight: 700;
   text-transform: uppercase;

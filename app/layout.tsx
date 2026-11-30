@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Fraunces, Hanken_Grotesk, Space_Mono } from "next/font/google";
+import { Outfit } from "next/font/google";
 import "./globals.css";
 import { AudienceProvider } from "@/components/AudienceProvider";
 import { ConsentProvider } from "@/components/ConsentProvider";
@@ -8,36 +8,15 @@ import Analytics from "@/components/Analytics";
 import GoogleTagManager from "@/components/GoogleTagManager";
 
 /*
-  Typography — "After Dark broadsheet" editorial system. Three families:
-  - Fraunces (--font-display): a high-contrast display serif with real character
-    (opsz/soft/wonk). Carries the headlines at magazine scale; the italic is the
-    signature accent treatment. Distinctive, premium, expressive.
-  - Hanken Grotesk (--font-sans): clean grotesque for body / UI. Quiet, modern,
-    legible — the foil that lets the serif sing.
-  - Space Mono (--font-mono): listings-style metadata — kickers, captions, index
-    labels, fine print. Ticket-stub / culture-paper energy.
-
-  Brand's licensed "Monarda" is not used; the editorial italic replaces it and
-  can be reintroduced later via --font-accent without structural change.
+  Typography: Outfit, the same family the OneRound app uses, so the site and the
+  app read as one product. All three historic CSS variables point at it, so the
+  inner pages that still reference --font-display / --font-mono pick it up
+  without a rewrite.
 */
-
-const fraunces = Fraunces({
-  variable: "--font-display",
+const outfit = Outfit({
+  variable: "--font-outfit",
   subsets: ["latin"],
-  style: ["normal", "italic"],
-  display: "swap",
-});
-
-const hanken = Hanken_Grotesk({
-  variable: "--font-sans",
-  subsets: ["latin"],
-  display: "swap",
-});
-
-const spaceMono = Space_Mono({
-  variable: "--font-mono",
-  subsets: ["latin"],
-  weight: ["400", "700"],
+  weight: ["400", "500", "600", "700", "800"],
   display: "swap",
 });
 
@@ -50,7 +29,7 @@ export const metadata: Metadata = {
     template: "%s · OneRound",
   },
   description:
-    "Five Roundies a month at Brisbane's best venues, plus exclusive deals and a live look at where everyone's going.",
+    "Your round. Every day. On us. A new Roundie every 12 hours at Brisbane's best bars, pubs and clubs, plus member-only deals.",
   applicationName: "OneRound",
   keywords: [
     "OneRound",
@@ -69,7 +48,7 @@ export const metadata: Metadata = {
     siteName: "OneRound",
     title: "OneRound",
     description:
-      "Five Roundies a month at Brisbane's best venues, plus exclusive deals and a live look at where everyone's going.",
+      "Your round. Every day. On us. A new Roundie every 12 hours at Brisbane's best bars, pubs and clubs, plus member-only deals.",
     locale: "en_AU",
     images: [
       {
@@ -84,7 +63,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "OneRound",
     description:
-      "Five Roundies a month at Brisbane's best venues, plus exclusive deals and a live look at where everyone's going.",
+      "Your round. Every day. On us. A new Roundie every 12 hours at Brisbane's best bars, pubs and clubs, plus member-only deals.",
     images: ["/og-image.png"],
   },
   robots: { index: true, follow: true },
@@ -120,7 +99,7 @@ export default function RootLayout({
   return (
     <html
       lang="en-AU"
-      className={`${fraunces.variable} ${hanken.variable} ${spaceMono.variable} h-full antialiased`}
+      className={`${outfit.variable} h-full antialiased`}
       // The script below mutates <html> before React hydrates, which React would
       // otherwise flag as a server/client attribute mismatch.
       suppressHydrationWarning
