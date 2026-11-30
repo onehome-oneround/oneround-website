@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Outfit } from "next/font/google";
+import SiteNav from "@/components/site/SiteNav";
 import "./globals.css";
 import { AudienceProvider } from "@/components/AudienceProvider";
 import { ConsentProvider } from "@/components/ConsentProvider";
@@ -119,6 +120,7 @@ export default function RootLayout({
         {/* ConsentProvider wraps everything that reads the tracking choice: the
             consent card and the analytics gate both live inside it. */}
         <ConsentProvider>
+          <SiteNav />
           <AudienceProvider>{children}</AudienceProvider>
           {/* Bottom-right consent card; renders only on a genuine first visit. */}
           <ConsentGate />

@@ -1,6 +1,8 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useState } from "react";
 import GetAppLink from "./GetAppLink";
 
@@ -21,37 +23,58 @@ const LINKS: Record<Side, { label: string; href: string }[]> = {
 
 export function Wordmark({ light = false }: { light?: boolean }) {
   return (
-    <span className={`text-[27px] font-bold tracking-[-0.5px] ${light ? "text-white" : "text-[#020031]"}`}>
-      One<span className="text-[#1E88F3]">Round</span>
-    </span>
+    <Image
+      src={light ? "/oneround-logo-white.png" : "/oneround-logo-navy.png"}
+      alt="OneRound"
+      width={light ? 3953 : 3942}
+      height={light ? 667 : 676}
+      priority={!light}
+      className="h-8 w-auto md:h-9"
+    />
   );
 }
 
+/*
+  Members / Venues switch. The nav lives in the root layout, so it stays mounted
+  across the two pages and the highlight slides instead of the header redrawing.
+  Both halves are fixed-width so nothing around them shifts.
+*/
 function Toggle({ side }: { side: Side }) {
-  const item = "rounded-full px-4 py-2.5 font-medium transition-colors";
-  const on = `${item} bg-[#020031] text-white hover:text-white`;
-  const off = `${item} text-[#3B4250] hover:text-[#020031]`;
+  const item = "relative z-10 flex w-[100px] items-center justify-center rounded-full py-2.5 font-medium transition-colors duration-300";
   return (
-    <div className="flex rounded-full bg-[#EDF2F9] p-1" role="group" aria-label="Choose who the site is for">
-      <Link href="/" className={side === "members" ? on : off} aria-current={side === "members" ? "page" : undefined}>
+    <div className="relative flex rounded-full bg-[#EDF2F9] p-1" role="group" aria-label="Choose who the site is for">
+      <span
+        aria-hidden="true"
+        className="absolute left-1 top-1 h-[calc(100%-8px)] w-[100px] rounded-full bg-[#020031] transition-transform duration-300 ease-out"
+        style={{ transform: side === "venues" ? "translateX(100px)" : "translateX(0)" }}
+      />
+      <Link href="/" scroll className={`${item} ${side === "members" ? "text-white hover:text-white" : "text-[#3B4250] hover:text-[#020031]"}`} aria-current={side === "members" ? "page" : undefined}>
         Members
       </Link>
-      <Link href="/venues" className={side === "venues" ? on : off} aria-current={side === "venues" ? "page" : undefined}>
+      <Link href="/venues" scroll className={`${item} ${side === "venues" ? "text-white hover:text-white" : "text-[#3B4250] hover:text-[#020031]"}`} aria-current={side === "venues" ? "page" : undefined}>
         Venues
       </Link>
     </div>
   );
 }
 
-export default function SiteNav({ side = "members" }: { side?: Side }) {
+export default function SiteNav() {
+  const pathname = usePathname() ?? "/";
+  const side: Side = pathname.startsWith("/venues") ? "venues" : "members";
   const [open, setOpen] = useState(false);
+  // Close the phone menu whenever the page changes.
+  const [lastPath, setLastPath] = useState(pathname);
+  if (lastPath !== pathname) {
+    setLastPath(pathname);
+    setOpen(false);
+  }
   const cta =
     side === "members" ? (
-      <GetAppLink placement="nav" className="rounded-full bg-[#0A0A12] px-5 py-3 font-semibold text-white hover:text-white">
+      <GetAppLink placement="nav" className="inline-flex w-[164px] justify-center rounded-full bg-[#0A0A12] py-3 font-semibold text-white hover:text-white">
         Get the app
       </GetAppLink>
     ) : (
-      <Link href="/venues#apply" className="rounded-full bg-[#0A0A12] px-5 py-3 font-semibold text-white hover:text-white">
+      <Link href="/venues#apply" className="inline-flex w-[164px] justify-center rounded-full bg-[#0A0A12] py-3 font-semibold text-white hover:text-white">
         Partner with us
       </Link>
     );
@@ -62,7 +85,7 @@ export default function SiteNav({ side = "members" }: { side?: Side }) {
         <Link href={side === "venues" ? "/venues" : "/"} aria-label="OneRound home">
           <Wordmark />
         </Link>
-        <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">
+        <nav aria-label="Main" className="hidden w-[340px] items-center justify-center gap-1 lg:flex">
           {LINKS[side].map((l) => (
             <a key={l.href} href={l.href} className="px-3.5 py-2.5 font-medium text-[#3B4250] hover:text-[#020031]">
               {l.label}

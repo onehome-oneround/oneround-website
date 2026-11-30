@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import SiteNav from "./SiteNav";
 import SiteFooter from "./SiteFooter";
 import VenueGrid from "./VenueGrid";
 import FaqList from "./FaqList";
@@ -60,7 +59,6 @@ const FAQS = [
 export default function VenuesHome() {
   return (
     <>
-      <SiteNav side="venues" />
       <main id="main-content" className="overflow-x-clip text-[#0A0A12]">
         {/* Hero */}
         <section className={`${W} flex flex-wrap items-center gap-10 pb-16 pt-4 md:pb-24 md:pt-6`}>
