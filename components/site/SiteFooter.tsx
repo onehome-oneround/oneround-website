@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Wordmark } from "./SiteNav";
-import { ABN, INSTAGRAM_URL, TIKTOK_URL } from "./links";
+import { ABN, INSTAGRAM_URL, TIKTOK_URL, VENUE_PORTAL_LOGIN_URL } from "./links";
 
 const COLUMNS = [
   {
@@ -17,6 +17,7 @@ const COLUMNS = [
     links: [
       { label: "OneRound for venues", href: "/venues" },
       { label: "Partner with us", href: "/venues#apply" },
+      { label: "Venue login", href: VENUE_PORTAL_LOGIN_URL },
       { label: "Venue terms", href: "/venue-terms" },
     ],
   },
@@ -33,7 +34,7 @@ const COLUMNS = [
 export default function SiteFooter() {
   return (
     <footer className="bg-[#020031] pb-28 pt-16 text-white md:pb-9 md:pt-[72px]">
-      <div className="mx-auto flex max-w-[1200px] flex-wrap justify-between gap-12 px-5 md:px-8">
+      <div className="mx-auto flex max-w-[1440px] flex-wrap justify-between gap-12 px-5 md:px-8">
         <div className="min-w-0 flex-[1_1_260px]">
           <Link href="/" aria-label="OneRound home">
             <Wordmark light />
@@ -54,7 +55,11 @@ export default function SiteFooter() {
               <ul className="flex flex-col gap-2.5">
                 {c.links.map((l) => (
                   <li key={l.href}>
-                    <Link href={l.href} className="text-[#A9B1D6] hover:text-white">{l.label}</Link>
+                    {l.href.startsWith("http") ? (
+                      <a href={l.href} target="_blank" rel="noopener noreferrer" className="text-[#A9B1D6] hover:text-white">{l.label}</a>
+                    ) : (
+                      <Link href={l.href} className="text-[#A9B1D6] hover:text-white">{l.label}</Link>
+                    )}
                   </li>
                 ))}
               </ul>
@@ -62,7 +67,7 @@ export default function SiteFooter() {
           ))}
         </div>
       </div>
-      <div className="mx-auto mt-14 flex max-w-[1200px] flex-wrap justify-between gap-x-6 gap-y-2.5 border-t border-white/10 px-5 pt-5 text-sm text-[#8C93BD] md:px-8">
+      <div className="mx-auto mt-14 flex max-w-[1440px] flex-wrap justify-between gap-x-6 gap-y-2.5 border-t border-white/10 px-5 pt-5 text-sm text-[#8C93BD] md:px-8">
         <span>© 2026 ONEROUND PTY LTD · ABN {ABN}</span>
         <span>18+ only · Please drink responsibly</span>
       </div>

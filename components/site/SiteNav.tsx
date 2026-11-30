@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import GetAppLink from "./GetAppLink";
+import { VENUE_PORTAL_LOGIN_URL } from "./links";
 
 type Side = "members" | "venues";
 
@@ -81,7 +82,7 @@ export default function SiteNav() {
 
   return (
     <header className="relative z-40">
-      <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-4 px-5 py-4 md:px-8 md:py-5">
+      <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-4 px-5 py-4 md:px-8 md:py-5">
         <Link href={side === "venues" ? "/venues" : "/"} aria-label="OneRound home">
           <Wordmark />
         </Link>
@@ -93,6 +94,14 @@ export default function SiteNav() {
           ))}
         </nav>
         <div className="hidden items-center gap-2.5 md:flex">
+          <a
+            href={VENUE_PORTAL_LOGIN_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hidden px-3 py-2.5 font-medium text-[#3B4250] hover:text-[#020031] xl:inline"
+          >
+            Venue login
+          </a>
           <Toggle side={side} />
           {cta}
         </div>
@@ -118,7 +127,12 @@ export default function SiteNav() {
               </a>
             ))}
           </nav>
-          <div className="mt-5">{cta}</div>
+          <div className="mt-5 flex flex-wrap items-center gap-4">
+            {cta}
+            <a href={VENUE_PORTAL_LOGIN_URL} target="_blank" rel="noopener noreferrer" className="font-medium text-[#3B4250]">
+              Venue login
+            </a>
+          </div>
         </div>
       )}
     </header>

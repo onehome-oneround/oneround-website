@@ -6,7 +6,7 @@ import FaqList from "./FaqList";
 import VenueApplyForm from "./VenueApplyForm";
 import { CONTACT_EMAIL, MEMBER_COUNT } from "./links";
 
-const W = "mx-auto max-w-[1200px] px-5 md:px-8";
+const W = "mx-auto max-w-[1440px] px-5 md:px-10 xl:px-14";
 const BLUE = "#2387F0";
 
 /* Example month of redemptions, for illustration only (labelled on the page). */

@@ -9,7 +9,7 @@ import GetAppLink from "./GetAppLink";
 import StoreButtons from "./StoreButtons";
 import { CONTACT_EMAIL, MEMBER_COUNT } from "./links";
 
-const W = "mx-auto max-w-[1200px] px-5 md:px-8";
+const W = "mx-auto max-w-[1440px] px-5 md:px-10 xl:px-14";
 
 function Check({ color = "#1E7A3E" }: { color?: string }) {
   return (
