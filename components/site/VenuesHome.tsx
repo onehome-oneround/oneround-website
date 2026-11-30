@@ -31,7 +31,7 @@ function Stat({ label, value }: { label: string; value: string }) {
   return (
     <div className="rounded-2xl border border-[#1F2B42] bg-[#121D31] p-[18px]">
       <div className="text-sm text-[#8C98B3]">{label}</div>
-      <div className="mt-1.5 text-[30px] font-semibold text-white md:text-[34px]">{value}</div>
+      <div className="mt-1.5 text-[26px] font-semibold text-white sm:text-[30px] md:text-[34px]">{value}</div>
     </div>
   );
 }
@@ -65,7 +65,7 @@ export default function VenuesHome() {
         {/* Hero */}
         <section className={`${W} flex flex-wrap items-center gap-10 pb-16 pt-4 md:pb-24 md:pt-6`}>
           <div className="min-w-0 flex-[1_1_440px]">
-            <h1 className="text-[54px] font-extrabold leading-[0.92] tracking-[-2px] sm:text-[78px] lg:text-[100px] lg:tracking-[-4px]">
+            <h1 className="text-[54px] font-extrabold leading-[0.92] tracking-[-2px] sm:text-[78px] lg:text-[92px] lg:tracking-[-3.5px]">
               Fill your
               <br />
               quiet nights.
@@ -83,7 +83,7 @@ export default function VenuesHome() {
             <div
               role="img"
               aria-label="The OneRound venue dashboard, with example data"
-              className="absolute left-0 right-[90px] top-5 rounded-[28px] bg-[#0A1424] p-5 text-white shadow-[0_30px_70px_rgba(2,0,49,0.28)] sm:right-[120px] sm:p-6"
+              className="absolute left-0 right-[56px] top-5 rounded-[28px] bg-[#0A1424] p-4 text-white shadow-[0_30px_70px_rgba(2,0,49,0.28)] sm:right-[120px] sm:p-6"
             >
               <div className="flex items-center justify-between">
                 <span className="text-lg font-semibold">Analytics Dashboard</span>
@@ -105,7 +105,7 @@ export default function VenuesHome() {
               height={1348}
               priority
               sizes="200px"
-              className="absolute bottom-0 right-0 w-[150px] drop-shadow-[0_24px_40px_rgba(2,0,49,0.25)] sm:w-[200px]"
+              className="absolute bottom-0 right-0 w-[130px] drop-shadow-[0_24px_40px_rgba(2,0,49,0.25)] sm:w-[200px]"
             />
             <div className="absolute bottom-5 left-0 rounded-[22px] bg-white px-5 py-4 shadow-[0_18px_50px_rgba(2,0,49,0.18)] sm:bottom-10 sm:-left-5">
               <span className="block text-sm text-[#4A5160]">&ldquo;Going&rdquo; to redeemed</span>

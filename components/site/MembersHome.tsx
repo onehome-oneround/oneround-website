@@ -4,6 +4,7 @@ import SiteFooter from "./SiteFooter";
 import VenueGrid from "./VenueGrid";
 import FaqList from "./FaqList";
 import FakeQr from "./FakeQr";
+import QrGet from "./QrGet";
 import Avatars from "./Avatars";
 import GetAppLink from "./GetAppLink";
 import StoreButtons from "./StoreButtons";
@@ -35,7 +36,7 @@ export default function MembersHome() {
         {/* Hero */}
         <section className={`${W} flex flex-wrap items-center gap-10 pb-16 pt-4 md:pb-24 md:pt-6`}>
           <div className="min-w-0 flex-[1_1_440px]">
-            <h1 className="text-[56px] font-extrabold leading-[0.92] tracking-[-2px] sm:text-[80px] lg:text-[104px] lg:tracking-[-4px]">
+            <h1 className="text-[56px] font-extrabold leading-[0.92] tracking-[-2px] sm:text-[80px] lg:text-[96px] lg:tracking-[-3.5px]">
               Your round.
               <br />
               Every day.
@@ -92,7 +93,7 @@ export default function MembersHome() {
 
         {/* Bento */}
         <section id="how" className={`${W} scroll-mt-6 pt-20 md:pt-28`}>
-          <h2 className="max-w-[22ch] text-[40px] font-bold leading-none tracking-[-1.5px] md:text-[64px] md:tracking-[-2px]">
+          <h2 className="max-w-[24ch] text-[40px] font-bold leading-none tracking-[-1.5px] md:text-[64px] md:tracking-[-2px]">
             One app. Three ways to win the night.
           </h2>
           <div className="mt-10 grid gap-5 md:mt-12 md:grid-cols-12">
@@ -158,7 +159,7 @@ export default function MembersHome() {
               </li>
               <li className="flex flex-col gap-4">
                 <div className="flex h-[150px] flex-col justify-center gap-2.5 rounded-3xl bg-[#F3F6FB] p-5" aria-hidden="true">
-                  {["Schooner of XXXX Gold", "Mimosa"].map((n) => (
+                  {["XXXX Gold schooner", "Mimosa"].map((n) => (
                     <div key={n} className="flex items-center justify-between gap-2.5 rounded-[14px] bg-white px-3.5 py-3">
                       <span className="text-[15px] font-semibold">{n}</span>
                       <span className="rounded-full bg-[#E3F4E8] px-2 py-1 text-xs font-semibold text-[#1E6B38]">25 left</span>
@@ -243,7 +244,7 @@ export default function MembersHome() {
               </div>
               <div className="mt-9 hidden items-center gap-6 md:flex">
                 <div className="rounded-2xl bg-white p-3">
-                  <Image src="/images/site/qr-get.svg" alt="Scan to download OneRound" width={96} height={96} unoptimized />
+                  <QrGet size={96} />
                 </div>
                 <div>
                   <p className="mb-3 font-semibold text-[#DCEBFC]">Scan with your phone, or</p>
