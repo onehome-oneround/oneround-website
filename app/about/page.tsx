@@ -36,7 +36,7 @@ export default function AboutPage() {
       <Nav />
       <main id="main-content" className="flex-1">
         {/* Header — white slab */}
-        <section className="bg-white px-5 pb-12 pt-24 sm:px-8 sm:pt-28">
+        <section className="bg-white px-5 pb-12 pt-6 sm:px-8 sm:pt-10">
           <div className="mx-auto max-w-[96rem]">
             <Link
               href="/"
@@ -55,7 +55,7 @@ export default function AboutPage() {
               className="mt-6 max-w-[18ch] text-ink"
               style={{ fontSize: "clamp(2.75rem, 7vw, 7rem)", lineHeight: "0.98", fontWeight: 600 }}
             >
-              Why we built <span className="italic accent-text">OneRound.</span>
+              Why we built <span className="accent-text">OneRound.</span>
             </h1>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-soft sm:text-lg">
               Two founders. Two frustrations with going out in Brisbane. One
@@ -85,7 +85,7 @@ export default function AboutPage() {
                       {p}
                     </p>
                   ))}
-                  <p className="mt-6 italic text-ink">&mdash; {f.name}</p>
+                  <p className="mt-6 text-ink">&mdash; {f.name}</p>
                 </div>
               </div>
             ))}

@@ -59,7 +59,7 @@ export default function HowSocialWorksPage() {
       <Nav />
       <main id="main-content" className="flex-1">
         {/* Header — white slab */}
-        <section className="bg-white px-5 pb-12 pt-24 sm:px-8 sm:pt-28">
+        <section className="bg-white px-5 pb-12 pt-6 sm:px-8 sm:pt-10">
           <div className="mx-auto max-w-[96rem]">
             <Link href="/" className="kicker inline-flex items-center gap-2 text-ink-soft transition-colors hover:text-ink">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -75,7 +75,7 @@ export default function HowSocialWorksPage() {
               className="mt-6 max-w-[16ch] text-ink"
               style={{ fontSize: "clamp(3rem, 8vw, 8rem)", lineHeight: "0.98", fontWeight: 600 }}
             >
-              How Social <span className="italic accent-text">works.</span>
+              How Social <span className="accent-text">works.</span>
             </h1>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-soft sm:text-lg">
               Seeing where everyone is heading is always free. It shows you where the

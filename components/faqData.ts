@@ -101,7 +101,7 @@ export const venueFaqs: Faq[] = [
   },
   {
     q: "What analytics do we get?",
-    a: "For your first three months, your OneRound partner sends you a personalised monthly report — Roundies redeemed, unique vs repeat members, top items, best times. The self-serve dashboard rolls out later in the year.",
+    a: "Your venue portal shows Roundies and Deals redeemed, unique vs repeat members, busiest hours and how many members who said they were going actually came in.",
   },
   {
     q: "What if a member behaves badly at our venue?",

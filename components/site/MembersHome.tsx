@@ -73,7 +73,7 @@ export default function MembersHome() {
               sizes="210px"
               className="absolute bottom-0 right-0 w-[150px] drop-shadow-[0_24px_40px_rgba(2,0,49,0.25)] sm:w-[210px]"
             />
-            <div className="absolute bottom-[90px] left-0 flex items-center gap-3.5 rounded-[22px] bg-white px-4 py-3.5 shadow-[0_18px_50px_rgba(2,0,49,0.18)] sm:bottom-[120px] sm:-left-6 sm:px-5 sm:py-4">
+            <div className="absolute bottom-[90px] left-0 hidden items-center gap-3.5 rounded-[22px] bg-white sm:flex px-4 py-3.5 shadow-[0_18px_50px_rgba(2,0,49,0.18)] sm:bottom-[120px] sm:-left-6 sm:px-5 sm:py-4">
               <span className="flex h-11 w-11 items-center justify-center rounded-[14px] bg-[#E3F4E8]"><Check /></span>
               <span>
                 <span className="block font-semibold sm:text-[17px]">Roundie redeemed</span>

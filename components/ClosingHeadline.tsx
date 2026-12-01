@@ -25,7 +25,7 @@ export default function ClosingHeadline({
       style={{ fontSize: "clamp(2.8rem, 7vw, 7rem)", lineHeight: "0.98", fontWeight: 600 }}
     >
       {p.lead}{" "}
-      <span className="italic text-blue">{p.accent}</span>
+      <span className="text-blue">{p.accent}</span>
     </h2>
   );
 }

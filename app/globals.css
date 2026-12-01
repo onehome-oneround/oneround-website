@@ -179,11 +179,10 @@
 
 /* Monospace listings label — the recurring metadata voice. */
 .kicker {
-  font-family: var(--font-outfit), ui-monospace, monospace;
-  font-size: 0.6875rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.2em;
+  font-family: var(--font-outfit), system-ui, sans-serif;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0;
 }
 
 /* Oversized editorial index numeral (01 — 08). Light weight, set huge. */
