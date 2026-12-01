@@ -5,7 +5,7 @@ import { publicVenues } from "@/components/venues";
 export default function VenueGrid({ title, id }: { title: string; id?: string }) {
   const list = [...publicVenues].sort((a, b) => a.name.replace(/^The /, "").localeCompare(b.name.replace(/^The /, "")));
   return (
-    <section id={id} aria-label="Partner venues" className="scroll-mt-6 bg-[#F3F6FB] py-12 md:py-14">
+    <section id={id} aria-label="Partner venues" className="scroll-mt-24 bg-[#F3F6FB] py-12 md:py-14">
       <div className="mx-auto max-w-[1440px] px-5 md:px-10 xl:px-14">
         <h2 className="text-center text-[24px] font-bold tracking-[-0.5px] md:text-[28px]">{title}</h2>
         <ul className="mt-8 grid grid-cols-3 gap-x-3 gap-y-6 sm:grid-cols-4 md:grid-cols-7 md:gap-x-4 md:gap-y-7">

@@ -115,7 +115,7 @@ export default function VenuesHome() {
         <VenueGrid title="Already on OneRound" />
 
         {/* Benefits */}
-        <section id="how" className={`${W} scroll-mt-6 py-20 md:py-28`}>
+        <section id="how" className={`${W} scroll-mt-24 py-20 md:py-28`}>
           <h2 className="max-w-[16ch] text-[40px] font-bold leading-none tracking-[-1.5px] md:text-[64px] md:tracking-[-2px]">
             More people through the door. Zero risk.
           </h2>
@@ -131,7 +131,7 @@ export default function VenuesHome() {
         </section>
 
         {/* Dashboard */}
-        <section id="dashboard" className="scroll-mt-6 bg-[#0A1424] text-white">
+        <section id="dashboard" className="scroll-mt-24 bg-[#0A1424] text-white">
           <div className={`${W} py-20 md:py-[104px]`}>
             <div className="flex flex-wrap items-end justify-between gap-6">
               <h2 className="text-[44px] font-bold leading-none tracking-[-1.5px] md:text-[64px] md:tracking-[-2px]">See every visit.</h2>
@@ -199,7 +199,7 @@ export default function VenuesHome() {
         <FaqList title="Venue questions" aside={<>Or email {CONTACT_EMAIL}.</>} items={FAQS} />
 
         {/* Apply */}
-        <section id="apply" className="scroll-mt-6 bg-[#020031] text-white">
+        <section id="apply" className="scroll-mt-24 bg-[#020031] text-white">
           <div className={`${W} flex flex-wrap gap-14 py-20 md:py-[104px]`}>
             <div className="min-w-0 flex-[1_1_320px]">
               <h2 className="text-[48px] font-bold leading-[0.98] tracking-[-2px] md:text-[72px] md:tracking-[-2.5px]">
