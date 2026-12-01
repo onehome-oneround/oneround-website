@@ -73,7 +73,7 @@ export default function MembersHome() {
               sizes="210px"
               className="absolute bottom-0 right-0 w-[150px] drop-shadow-[0_24px_40px_rgba(2,0,49,0.25)] sm:w-[210px]"
             />
-            <div className="absolute bottom-[90px] left-0 flex items-center gap-3.5 rounded-[22px] bg-white px-4 py-3.5 shadow-[0_18px_50px_rgba(2,0,49,0.18)] sm:bottom-[120px] sm:-left-6 sm:px-5 sm:py-4">
+            <div className="absolute bottom-[90px] left-0 hidden items-center gap-3.5 rounded-[22px] bg-white sm:flex px-4 py-3.5 shadow-[0_18px_50px_rgba(2,0,49,0.18)] sm:bottom-[120px] sm:-left-6 sm:px-5 sm:py-4">
               <span className="flex h-11 w-11 items-center justify-center rounded-[14px] bg-[#E3F4E8]"><Check /></span>
               <span>
                 <span className="block font-semibold sm:text-[17px]">Roundie redeemed</span>
@@ -140,8 +140,8 @@ export default function MembersHome() {
               <br />
               your round.
             </h2>
-            <ol className="grid min-w-0 flex-[2_1_640px] gap-[18px] sm:grid-cols-3">
-              <li className="flex flex-col gap-4">
+            <ol className="grid min-w-0 flex-[2_1_640px] gap-10 sm:grid-cols-3 sm:gap-[18px]">
+              <li className="flex flex-col-reverse gap-4 sm:flex-col">
                 <div className="flex h-[150px] flex-col justify-center gap-2.5 rounded-3xl bg-[#F3F6FB] p-5" aria-hidden="true">
                   {[["the-normanby", "The Normanby"], ["the-magee", "The Magee"]].map(([s, n]) => (
                     <div key={s} className="flex items-center gap-3 rounded-[14px] bg-white px-3 py-2">
@@ -155,7 +155,7 @@ export default function MembersHome() {
                   <p className="mt-1.5 text-[22px] font-semibold">Pick a venue</p>
                 </div>
               </li>
-              <li className="flex flex-col gap-4">
+              <li className="flex flex-col-reverse gap-4 sm:flex-col">
                 <div className="flex h-[150px] flex-col justify-center gap-2.5 rounded-3xl bg-[#F3F6FB] p-5" aria-hidden="true">
                   {["XXXX Gold schooner", "Mimosa"].map((n) => (
                     <div key={n} className="flex items-center justify-between gap-2.5 rounded-[14px] bg-white px-3.5 py-3">
@@ -169,7 +169,7 @@ export default function MembersHome() {
                   <p className="mt-1.5 text-[22px] font-semibold">Pick a Roundie</p>
                 </div>
               </li>
-              <li className="flex flex-col gap-4">
+              <li className="flex flex-col-reverse gap-4 sm:flex-col">
                 <div className="flex h-[150px] items-center gap-4 rounded-3xl bg-[#F3F6FB] p-5" aria-hidden="true">
                   <div className="rounded-2xl bg-white p-3"><FakeQr size={90} /></div>
                   <span className="text-[15px] font-semibold leading-snug">

@@ -22,7 +22,7 @@ export default function PartneredVenuesPage() {
       <Nav />
       <main id="main-content" className="flex-1">
         {/* Header — white slab */}
-        <section className="bg-white px-5 pb-12 pt-24 sm:px-8 sm:pt-28">
+        <section className="bg-white px-5 pb-12 pt-6 sm:px-8 sm:pt-10">
           <div className="mx-auto max-w-[96rem]">
             <Link
               href="/"
@@ -41,10 +41,10 @@ export default function PartneredVenuesPage() {
               className="mt-6 max-w-[16ch] text-ink"
               style={{ fontSize: "clamp(3rem, 8vw, 8rem)", lineHeight: "0.98", fontWeight: 600 }}
             >
-              Partnered <span className="italic accent-text">venues.</span>
+              Partnered <span className="accent-text">venues.</span>
             </h1>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-soft sm:text-lg">
-              {`${count} launch partners across Brisbane, with more added all the time. Redeem Roundies on us each month, unlock exclusive Deals, and see where everyone’s headed.`}
+              {`${count} partner venues across Brisbane, with more added all the time. Redeem a Roundie every 12 hours, unlock exclusive Deals, and see where everyone’s headed.`}
             </p>
           </div>
         </section>
@@ -96,7 +96,7 @@ export default function PartneredVenuesPage() {
               className="mt-6 max-w-[18ch] text-white"
               style={{ fontSize: "clamp(2.8rem, 7vw, 7rem)", lineHeight: "0.98", fontWeight: 600 }}
             >
-              See where everyone&rsquo;s <span className="italic text-blue">going.</span>
+              See where everyone&rsquo;s <span className="text-blue">going.</span>
             </h2>
             <div className="mt-10 border-t border-white/25 pt-10">
               <Link href="/" className="kicker text-white/60 transition-colors hover:text-white">

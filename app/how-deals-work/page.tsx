@@ -29,14 +29,14 @@ const steps: Step[] = [
     title: "See what deals a venue is offering",
     body: "Open the app and browse a venue's deals to see what is on, then choose the one you want.",
     visual: "phone",
-    src: "/images/menu-deal.png",
+    src: "/images/app-deals.png",
   },
   {
     n: "02",
     title: "Scan the deal's QR code",
     body: "At the venue, scan the deal's QR code to unlock the offer.",
     visual: "phone",
-    src: "/images/qr-deal.png",
+    src: "/images/app-redeem-deal.png",
   },
   {
     n: "03",
@@ -53,7 +53,7 @@ export default function HowDealsWorkPage() {
       <Nav />
       <main id="main-content" className="flex-1">
         {/* Header — white slab */}
-        <section className="bg-white px-5 pb-12 pt-24 sm:px-8 sm:pt-28">
+        <section className="bg-white px-5 pb-12 pt-6 sm:px-8 sm:pt-10">
           <div className="mx-auto max-w-[96rem]">
             <Link href="/" className="kicker inline-flex items-center gap-2 text-ink-soft transition-colors hover:text-ink">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -69,11 +69,11 @@ export default function HowDealsWorkPage() {
               className="mt-6 max-w-[16ch] text-ink"
               style={{ fontSize: "clamp(3rem, 8vw, 8rem)", lineHeight: "0.98", fontWeight: 600 }}
             >
-              How Deals <span className="italic accent-text">work.</span>
+              How Deals <span className="accent-text">work.</span>
             </h1>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-soft sm:text-lg">
               Deals are exclusive offers you will only find through OneRound, on top of
-              your monthly Roundies. Use as many as you like, whenever they are running.
+              your Roundies. Use as many as you like, whenever they are running.
               Here is all there is to it.
             </p>
           </div>

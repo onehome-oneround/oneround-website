@@ -36,7 +36,7 @@ const steps: Step[] = [
     title: "Order and scan",
     body: "At the venue, let the staff know what you'd like, then scan your unique code to redeem it. Quick and contactless.",
     visual: "phone",
-    src: "/images/qr-round.png",
+    src: "/images/app-redeem-roundie.png",
   },
   {
     n: "03",
@@ -53,7 +53,7 @@ export default function HowRoundiesWorkPage() {
       <Nav />
       <main id="main-content" className="flex-1">
         {/* Header — white slab */}
-        <section className="bg-white px-5 pb-12 pt-24 sm:px-8 sm:pt-28">
+        <section className="bg-white px-5 pb-12 pt-6 sm:px-8 sm:pt-10">
           <div className="mx-auto max-w-[96rem]">
             <Link href="/" className="kicker inline-flex items-center gap-2 text-ink-soft transition-colors hover:text-ink">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -69,7 +69,7 @@ export default function HowRoundiesWorkPage() {
               className="mt-6 max-w-[16ch] text-ink"
               style={{ fontSize: "clamp(3rem, 8vw, 8rem)", lineHeight: "0.98", fontWeight: 600 }}
             >
-              How Roundies <span className="italic accent-text">work.</span>
+              How Roundies <span className="accent-text">work.</span>
             </h1>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-soft sm:text-lg">
               A Roundie is one item on us at a partnered venue — a drink, a snack,

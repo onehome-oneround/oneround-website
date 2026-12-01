@@ -105,7 +105,7 @@ export default function VenuesHome() {
               sizes="200px"
               className="absolute bottom-0 right-0 w-[130px] drop-shadow-[0_24px_40px_rgba(2,0,49,0.25)] sm:w-[200px]"
             />
-            <div className="absolute bottom-5 left-0 rounded-[22px] bg-white px-5 py-4 shadow-[0_18px_50px_rgba(2,0,49,0.18)] sm:bottom-10 sm:-left-5">
+            <div className="absolute bottom-5 left-0 hidden rounded-[22px] bg-white px-5 py-4 sm:block shadow-[0_18px_50px_rgba(2,0,49,0.18)] sm:bottom-10 sm:-left-5">
               <span className="block text-sm text-[#4A5160]">&ldquo;Going&rdquo; to redeemed</span>
               <span className="block text-[32px] font-bold text-[#1E88F3]">86%</span>
             </div>

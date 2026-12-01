@@ -24,7 +24,7 @@ export default function WeeklyWinsTermsPage() {
   return (
     <>
       <Nav />
-      <main className="flex-1 bg-[color:var(--paper)] px-5 pb-24 pt-32 sm:px-8 sm:pt-40">
+      <main className="flex-1 bg-[color:var(--paper)] px-5 pb-24 pt-10 sm:px-8 sm:pt-14">
         <article className="mx-auto max-w-[44rem]">
           <header>
             <p className="kicker text-ink-faint">Legal / Weekly Wins Terms</p>
