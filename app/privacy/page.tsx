@@ -34,7 +34,8 @@ const PROVIDERS = [
   },
   {
     provider: "Meta Platforms, Inc.",
-    purpose: "Advertising and pixel tracking (subject to your consent)",
+    purpose:
+      "Advertising: the Meta Pixel on our website (subject to your consent) and app event measurement in the OneRound app",
     location: "United States",
   },
   {
@@ -65,7 +66,7 @@ export default function PrivacyPage() {
             <h1 className="display-section mt-4 text-ink">Privacy Policy</h1>
             <div className="mt-5 space-y-1 font-mono text-[0.8125rem] tracking-[0.02em] text-ink-faint">
               <p>Effective date: 10 August 2026</p>
-              <p>Last updated: 8 October 2026</p>
+              <p>Last updated: 8 December 2026</p>
             </div>
           </header>
 
@@ -214,7 +215,9 @@ export default function PrivacyPage() {
               </li>
               <li>
                 To advertise OneRound to potential members through platforms such
-                as Meta and Google (subject to your consent)
+                as Meta and Google, and to measure whether those ads lead to app
+                installs, sign-ups and subscriptions (on our website, subject to
+                your consent)
               </li>
               <li>To respond to your questions and support requests</li>
               <li>
@@ -277,6 +280,38 @@ export default function PrivacyPage() {
             <p>
               We also store a small preference in your browser to remember your
               consent choice, so we do not ask you again.
+            </p>
+            <h3>In the OneRound app</h3>
+            <p>
+              The OneRound app includes Meta&rsquo;s software development kit
+              (the Facebook SDK) so we can measure whether our ads on Facebook
+              and Instagram lead to people installing and using the app. The app
+              tells Meta when it is installed or opened, when a new member
+              finishes signing up, and when a member buys a subscription (with
+              the subscription type only, such as monthly or yearly). Meta also
+              receives technical information about your device, such as its
+              model, operating system and app version.
+            </p>
+            <p>
+              We never send Meta your name, phone number, email address, photo
+              or location. On iPhone, the app does not ask to track you and Meta
+              does not receive your device&rsquo;s advertising identifier; Meta
+              measures results through Apple&rsquo;s privacy-preserving
+              reporting. On Android, Meta may receive your device&rsquo;s
+              advertising ID, which you can reset or delete in your phone&rsquo;s
+              settings (Settings &gt; Privacy &gt; Ads, or Settings &gt; Google
+              &gt; Ads).
+            </p>
+            <p>
+              Meta handles this information under its own{" "}
+              <a
+                href="https://www.facebook.com/privacy/policy"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                privacy policy
+              </a>
+              , and it is transferred to servers outside Australia.
             </p>
             <p>
               <strong>Opting out with the providers.</strong> As well as declining
