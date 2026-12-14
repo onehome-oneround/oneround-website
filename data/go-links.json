@@ -1,0 +1,31 @@
+{
+  "_readme": "Per-video tracking links. Each entry makes https://oneround.au/go/<slug> live. Slugs: lowercase letters, numbers and dashes, max 48 characters, never reused. Add one entry per new video (main version) and one per venue edition. See app/go/[slug]/route.ts.",
+  "links": [
+    { "slug": "pay-full-price", "video": "2026-12-03 He wanna pay full price.mp4", "format": "pre_kit", "venue": "", "created": "2026-12-03" },
+    { "slug": "havent-done-much", "video": "2026-12-03 Haven't done much this year.mp4", "format": "pre_kit", "venue": "", "created": "2026-12-03" },
+    { "slug": "5-stages", "video": "2026-12-03 5 stages of being a member.mp4", "format": "pre_kit", "venue": "", "created": "2026-12-03" },
+    { "slug": "how-to-redeem", "video": "2026-12-03 How to redeem a Roundie.mp4", "format": "pre_kit", "venue": "", "created": "2026-12-03" },
+    { "slug": "zero-at-the-bar", "video": "2026-12-03 $0 at the bar receipt reel.mp4", "format": "pre_kit", "venue": "", "created": "2026-12-03" },
+    { "slug": "whos-that", "video": "2026-12-04 Who's That soft launch.mp4", "format": "pre_kit", "venue": "", "created": "2026-12-04" },
+    { "slug": "everyone-gets-a-roundie", "video": "2026-12-07 In this town everyone gets a Roundie.mp4", "format": "pre_kit", "venue": "", "created": "2026-12-07" },
+    { "slug": "brissy-gta6", "video": "2026-12-09 Brissy version of GTA 6.mp4", "format": "pre_kit", "venue": "", "created": "2026-12-09" },
+    { "slug": "give-me-a-sign", "video": "2026-12-11 Give me a sign.mp4", "format": "footage_pov", "venue": "The Last Man Standing", "created": "2026-12-11" },
+    { "slug": "give-me-a-sign-lms", "video": "2026-12-11 Give me a sign venue The Last Man Standing.mp4", "format": "footage_pov", "venue": "The Last Man Standing", "created": "2026-12-11" },
+    { "slug": "friday-group-chat", "video": "2026-12-11 group_chat - Friday group chat.mp4", "format": "group_chat", "venue": "The Normanby", "created": "2026-12-11" },
+    { "slug": "friday-group-chat-normanby", "video": "2026-12-11 group_chat - Friday group chat - The Normanby edition.mp4", "format": "group_chat", "venue": "The Normanby", "created": "2026-12-11" },
+    { "slug": "friday-group-chat-magee", "video": "2026-12-11 group_chat - Friday group chat - The Magee edition.mp4", "format": "group_chat", "venue": "The Magee", "created": "2026-12-11" },
+    { "slug": "friday-group-chat-sugar", "video": "2026-12-11 group_chat - Friday group chat - Sugar edition.mp4", "format": "group_chat", "venue": "Sugar", "created": "2026-12-11" },
+    { "slug": "notes-month-list", "video": "2026-12-11 notes_app_list - Notes app month list.mp4", "format": "notes_app_list", "venue": "The Normanby", "created": "2026-12-11" },
+    { "slug": "3-taps-schooner", "video": "2026-12-11 app_walkthrough - 3 taps to a schooner.mp4", "format": "app_walkthrough", "venue": "The Normanby", "created": "2026-12-11" },
+    { "slug": "loser-buys-round", "video": "2026-12-11 footage_pov - Loser buys the round.mp4", "format": "footage_pov", "venue": "The Normanby", "created": "2026-12-11" },
+    { "slug": "two-bills", "video": "2026-12-11 split_compare - Same week two bills.mp4", "format": "split_compare", "venue": "Sugar", "created": "2026-12-11" },
+    { "slug": "ranking-roundies", "video": "2026-12-11 ranking_list - Ranking Brisbane Roundies.mp4", "format": "ranking_list", "venue": "Viscosity", "created": "2026-12-11" },
+    { "slug": "roundie-reset", "video": "2026-12-11 meme_caption - Checking if my Roundie reset.mp4", "format": "meme_caption", "venue": "The Normanby", "created": "2026-12-11" },
+    { "slug": "wrapped-2026", "video": "2026-12-11 wrapped_stats - OneRound Wrapped 2026.mp4", "format": "wrapped_stats", "venue": "The Normanby", "created": "2026-12-11" },
+    { "slug": "saturday-notifications", "video": "2026-12-11 notification_receipt - Saturday notifications.mp4", "format": "notification_receipt", "venue": "The Normanby", "created": "2026-12-11" },
+    { "slug": "first-round-on-us", "video": "2026-12-11 kinetic_story - First round on us.mp4", "format": "kinetic_story", "venue": "The Normanby", "created": "2026-12-11" },
+    { "slug": "oweek-uq", "video": "O-Week 2027 print QR (UQ)", "format": "print_qr", "venue": "", "created": "2026-12-12" },
+    { "slug": "oweek-qut", "video": "O-Week 2027 print QR (QUT)", "format": "print_qr", "venue": "", "created": "2026-12-12" },
+    { "slug": "oweek-griffith", "video": "O-Week 2027 print QR (Griffith)", "format": "print_qr", "venue": "", "created": "2026-12-12" }
+  ]
+}
