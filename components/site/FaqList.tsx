@@ -9,7 +9,7 @@ export default function FaqList({
   items: { q: string; a: string }[];
 }) {
   return (
-    <section id="faq" className="mx-auto max-w-[880px] scroll-mt-6 px-5 py-20 md:px-8 md:py-24">
+    <section id="faq" className="mx-auto max-w-[880px] scroll-mt-24 px-5 py-20 md:px-8 md:py-24">
       <div className="text-center">
         <h2 className="text-[40px] font-bold leading-none tracking-[-1.5px] md:text-[56px]">{title}</h2>
         <p className="mx-auto mt-4 max-w-[30rem] text-lg leading-relaxed text-[#4A5160]">{aside}</p>

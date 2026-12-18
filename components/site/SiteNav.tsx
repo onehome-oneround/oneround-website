@@ -81,7 +81,7 @@ export default function SiteNav() {
     );
 
   return (
-    <header className="relative z-40">
+    <header className="sticky top-0 z-40 border-b border-[#EEF1F6] bg-white/90 backdrop-blur-md supports-[backdrop-filter]:bg-white/80">
       <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-4 px-5 py-4 md:px-8 md:py-5">
         <Link href={side === "venues" ? "/venues" : "/"} aria-label="OneRound home">
           <Wordmark />

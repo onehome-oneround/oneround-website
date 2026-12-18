@@ -90,7 +90,7 @@ export default function MembersHome() {
         <VenueGrid id="venues" title="Where you can use it" />
 
         {/* Bento */}
-        <section id="how" className={`${W} scroll-mt-6 pt-20 md:pt-28`}>
+        <section id="how" className={`${W} scroll-mt-24 pt-20 md:pt-28`}>
           <h2 className="max-w-[24ch] text-[40px] font-bold leading-none tracking-[-1.5px] md:text-[64px] md:tracking-[-2px]">
             One app. Three ways to win the night.
           </h2>
@@ -218,7 +218,7 @@ export default function MembersHome() {
         <FaqList title="Questions" aside={<>Anything else, email {CONTACT_EMAIL}.</>} items={FAQS} />
 
         {/* $9.99 band, also the desktop download section that /get sends to */}
-        <section id="download" className={`${W} scroll-mt-6 pb-24 md:pb-28`}>
+        <section id="download" className={`${W} scroll-mt-24 pb-24 md:pb-28`}>
           <div className="relative flex flex-wrap items-center gap-10 overflow-hidden rounded-[32px] bg-gradient-to-br from-[#1E88F3] to-[#0B5CC2] px-6 py-14 text-white md:rounded-[40px] md:px-16 md:py-[72px]">
             <div aria-hidden="true" className="absolute -right-32 -top-32 h-[520px] w-[520px] rounded-full bg-white/[0.08]" />
             <div className="relative min-w-0 flex-[1_1_440px]">
